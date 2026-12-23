@@ -1,0 +1,6 @@
+{
+  "name": "Employee Management System",
+  "description": "Full-stack MERN Employee Management System powered by MongoDB and Mongoose with role-based access, attendance tracking, leave approvals, salary revision history, and automated payroll generation with PDF payslips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
